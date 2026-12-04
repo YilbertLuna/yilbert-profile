@@ -30,7 +30,7 @@ export default function Home() {
           </a>
           <ul className="flex gap-4 text-muted sm:gap-6">
             {nav.map(([id, label]) => (
-              <li key={id} className={id === "sobre-mi" ? "hidden sm:block" : ""}>
+              <li key={id} className={id === "sobre-mi" || id === "experiencia" ? "hidden sm:block" : ""}>
                 <a href={`#${id}`} className="hover:text-fg">{label}</a>
               </li>
             ))}

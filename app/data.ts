@@ -1,0 +1,122 @@
+// Todo el contenido del sitio vive aquí. Para cambiar textos, edita solo este archivo.
+
+export const profile = {
+  name: "Yilbert Luna Escobar",
+  fullName: "Yilbert Leonardo Luna Escobar",
+  title: "Ingeniero de Sistemas · Desarrollador full stack",
+  location: "Cúcuta, Colombia",
+  available: true,
+  intro:
+    "Construyo productos completos: la app, el panel, el backend y las automatizaciones que los conectan. Me importa que el software funcione en producción, no solo en la demo.",
+  about: [
+    "Soy ingeniero de sistemas y desarrollador full stack. Trabajo con React y Next.js en el frontend, Node.js, PostgreSQL y Firebase en el backend, y Flutter para apps móviles.",
+    "En Polingo Idiomas fui el desarrollador principal de su sistema de gestión: un panel web, una app para profesores publicada en App Store y Google Play, y automatizaciones con IA. Cubrí el ciclo entero, desde diseñar pantallas hasta atender incidentes en producción.",
+    "Me gusta encontrar la solución simple que resuelve el problema de verdad: medir antes de optimizar, dejar el código documentado y que el que llegue después lo entienda.",
+  ],
+  email: "yilbert.luna.e@gmail.com",
+  phone: "+57 312 310 0441",
+  whatsapp: "573123100441",
+  github: "https://github.com/YilbertLuna",
+  linkedin: "https://linkedin.com/in/yilbertluna",
+  cv: "/cv-yilbert-luna.pdf",
+};
+
+export const skills: { group: string; items: string[] }[] = [
+  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "Flutter"] },
+  { group: "Backend", items: ["Node.js", "Express", "APIs REST", "Cloud Functions", "n8n"] },
+  { group: "Datos", items: ["PostgreSQL", "Sequelize", "Firestore"] },
+  { group: "Infra", items: ["Firebase", "Docker", "GitHub Actions", "Linux"] },
+];
+
+export type Project = {
+  name: string;
+  org: string;
+  description: string;
+  highlight?: string;
+  tags: string[];
+  links?: { label: string; href: string }[];
+};
+
+export const projects: Project[] = [
+  {
+    name: "App del profesor",
+    org: "Polingo Idiomas",
+    description:
+      "App móvil con la que los profesores ven su agenda, evalúan a los estudiantes y siguen su progreso con gráficas.",
+    highlight: "Publicada en App Store y Google Play",
+    tags: ["Flutter", "FlutterFlow", "Firebase"],
+    links: [{ label: "polingoidiomas.com", href: "https://polingoidiomas.com" }],
+  },
+  {
+    name: "Panel de administración",
+    org: "Polingo Idiomas",
+    description:
+      "Panel web para gestionar grupos, estudiantes, clases, suscripciones y pagos de la academia y su laboratorio.",
+    highlight: "En producción, con CI/CD en GitHub Actions",
+    tags: ["Flutter Web", "Firestore", "GitHub Actions"],
+  },
+  {
+    name: "Backend y permisos",
+    org: "Polingo Idiomas",
+    description:
+      "Cloud Functions en Node.js con autenticación y permisos por rol. Operaciones masivas idempotentes para no duplicar registros.",
+    tags: ["Node.js", "Cloud Functions", "Firebase Auth"],
+  },
+  {
+    name: "Planificación de clases con IA",
+    org: "Polingo Idiomas",
+    description:
+      "Flujos en n8n que proponen las actividades de cada clase al profesor y generan el reporte mensual de cada estudiante.",
+    highlight: "98 % menos costo por solicitud (de 0,028 a 0,0005 USD)",
+    tags: ["n8n", "IA", "Automatización"],
+  },
+  {
+    name: "Gestión Social",
+    org: "Gobernación del Estado Táchira",
+    description:
+      "Sistema para registrar, buscar y dar seguimiento a trámites sociales. Reemplazó al sistema legado en PHP5. Incluye login JWT y PDF con código QR.",
+    highlight: "La institución tramita sus solicitudes con él",
+    tags: ["Next.js", "Express", "PostgreSQL", "Docker"],
+    links: [
+      { label: "Frontend", href: "https://github.com/YilbertLuna/frontend_GestionSocial" },
+      { label: "Backend", href: "https://github.com/YilbertLuna/backend_GestionSocial" },
+    ],
+  },
+  {
+    name: "PIO",
+    org: "Proyecto universitario",
+    description:
+      "Red social con registro, login, rutas protegidas y publicaciones. Backend, base de datos y frontend corren en contenedores.",
+    tags: ["TypeScript", "PostgreSQL", "Docker"],
+    links: [{ label: "Código", href: "https://github.com/YilbertLuna/PIO" }],
+  },
+];
+
+export const jobs = [
+  {
+    period: "sept. 2025 — nov. 2026",
+    role: "Full Stack Developer",
+    company: "Polingo Idiomas",
+    points: [
+      "Desarrollador principal del sistema de gestión: panel web y app de profesores en iOS y Android.",
+      "Backend en Cloud Functions con permisos por rol sobre Firestore, Auth y Storage.",
+      "Bajé un 98 % el costo de la IA comparando modelos con solicitudes reales y una prueba de carga.",
+      "Despliegues, CI/CD y soporte de producción con Crashlytics y auditoría de datos.",
+    ],
+  },
+  {
+    period: "feb. 2025 — may. 2025",
+    role: "Pasante de desarrollo",
+    company: "Gobernación del Estado Táchira",
+    points: [
+      "Frontend en Next.js y API REST en Express con Sequelize y PostgreSQL, en capas.",
+      "Entregué el módulo con el que la institución dejó el sistema legado en PHP5.",
+    ],
+  },
+  {
+    period: "sept. 2020 — may. 2025",
+    role: "Ingeniería en Sistemas",
+    company: "Universidad Bicentenaria de Aragua",
+    points: [],
+  },
+];

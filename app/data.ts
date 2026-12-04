@@ -35,6 +35,8 @@ export type Project = {
   org: string;
   description: string;
   items?: string[];
+  // thumb: recorte legible para la tarjeta; full: la captura completa que se abre al tocarla
+  image?: { thumb: string; full: string; alt: string; width: number; height: number };
   highlight?: string;
   tags: string[];
   links?: { label: string; href: string }[];
@@ -58,6 +60,13 @@ export const projects: Project[] = [
     org: "Polingo Idiomas",
     description:
       "Panel web para gestionar grupos, estudiantes, clases, suscripciones y pagos de la academia y su laboratorio.",
+    image: {
+      thumb: "/proyectos/panel-polingo-thumb.webp",
+      full: "/proyectos/panel-polingo.webp",
+      alt: "Calendario semanal del panel con las clases de la academia; los nombres están difuminados",
+      width: 1000,
+      height: 567,
+    },
     highlight: "En producción, con CI/CD en GitHub Actions",
     tags: ["Flutter Web", "Firestore", "GitHub Actions"],
   },

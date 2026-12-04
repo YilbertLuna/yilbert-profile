@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { jobs, profile, projects, skills } from "./data";
 
 const nav = [
@@ -87,6 +88,13 @@ export default function Home() {
           <div className="grid gap-4 sm:grid-cols-2">
             {projects.map((p) => (
               <article key={p.name} className="flex flex-col rounded-lg border border-line bg-surface p-6 transition-colors hover:border-muted">
+                {p.image && (
+                  <a href={p.image.full} target="_blank" rel="noreferrer" title="Ver captura completa"
+                    className="-mx-2 -mt-2 mb-5 block overflow-hidden rounded-md border border-line">
+                    <Image src={p.image.thumb} alt={p.image.alt} width={p.image.width} height={p.image.height}
+                      sizes="(min-width: 640px) 400px, 100vw" className="transition-transform duration-300 hover:scale-[1.02]" />
+                  </a>
+                )}
                 <p className="font-mono text-xs text-muted">{p.org}</p>
                 <h3 className="mt-2 text-xl font-semibold">{p.name}</h3>
                 <p className="mt-3 leading-relaxed text-muted">{p.description}</p>

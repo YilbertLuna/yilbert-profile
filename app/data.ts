@@ -9,7 +9,7 @@ export const profile = {
   intro:
     "Construyo productos completos: la app, el panel, el backend y las automatizaciones que los conectan. Me importa que el software funcione en producción, no solo en la demo.",
   about: [
-    "Soy ingeniero de sistemas y desarrollador full stack. Trabajo con React y Next.js en el frontend, Node.js, PostgreSQL y Firebase en el backend, y Flutter para apps móviles.",
+    "Soy ingeniero de sistemas y desarrollador full stack. Trabajo con React y Next.js en el frontend, Node.js, PostgreSQL y Firebase en el backend, y React Native y Flutter para apps móviles.",
     "Puedo llevar un producto de la idea a producción sin depender de otros: diseño las pantallas, armo el backend, automatizo lo repetitivo y me quedo para mantenerlo cuando ya lo usan personas reales.",
     "Busco la solución simple que resuelve el problema de verdad, mido antes de optimizar y dejo el código documentado para que el que llegue después lo entienda.",
   ],
@@ -22,10 +22,12 @@ export const profile = {
 };
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "Flutter"] },
-  { group: "Backend", items: ["Node.js", "Express", "APIs REST", "Cloud Functions", "n8n"] },
+  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS"] },
+  { group: "Móvil", items: ["React Native", "Expo", "Flutter", "FlutterFlow"] },
+  { group: "Backend", items: ["Node.js", "Express", "APIs REST", "Cloud Functions"] },
   { group: "Datos", items: ["PostgreSQL", "Sequelize", "Firestore"] },
   { group: "Infra", items: ["Firebase", "Docker", "GitHub Actions", "Linux"] },
+  { group: "IA y automatización", items: ["Claude", "Claude Code", "n8n"] },
 ];
 
 export type Project = {

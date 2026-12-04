@@ -101,6 +101,25 @@ export const projects: Project[] = [
     tags: ["n8n", "IA", "Webhooks", "Firebase"],
   },
   {
+    name: "Polingo Nursery School",
+    org: "Polingo Idiomas · App y panel",
+    description:
+      "App para el preescolar: los profesores registran la rutina diaria de cada niño (comida, sueño, higiene) y su evaluación, y las familias lo ven al momento, con chat y fotos del curso. Incluye un panel web para la dirección.",
+    image: {
+      thumb: "/proyectos/nursery-thumb.webp",
+      full: "/proyectos/nursery.webp",
+      alt: "Rutina diaria de un niño vista por su familia en la app de Nursery, con datos de prueba",
+      width: 1000,
+      height: 567,
+    },
+    highlight: "Reportes con IA de lo académico, la asistencia y el comportamiento",
+    tags: ["Flutter", "Firebase", "Cloud Functions"],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/co/app/polingo-nurser/id6752624607" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.digideapps.polingoNurserySchool" },
+    ],
+  },
+  {
     name: "Gestión Social",
     org: "Gobernación del Estado Táchira",
     description:

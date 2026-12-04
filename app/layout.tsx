@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { profile } from "./data";
 import "./globals.css";
 
@@ -24,6 +26,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="es">
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}>
         {children}
+        {/* Solo envían datos en Vercel con Analytics y Speed Insights activados; en local no hacen nada */}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

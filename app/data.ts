@@ -39,13 +39,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "App del profesor",
-    org: "Polingo Idiomas",
+    name: "Polingo Laboratorio de Idiomas",
+    org: "Polingo Idiomas · App del profesor",
     description:
       "App móvil con la que los profesores ven su agenda, evalúan a los estudiantes y siguen su progreso con gráficas.",
     highlight: "Publicada en App Store y Google Play",
     tags: ["Flutter", "FlutterFlow", "Firebase"],
-    links: [{ label: "polingoidiomas.com", href: "https://polingoidiomas.com" }],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/co/app/polingo-laboratorio-de-idiomas/id6755315413" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.digideapps.polingoTeacher" },
+    ],
   },
   {
     name: "Panel de administración",

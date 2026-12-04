@@ -91,14 +91,20 @@ export default function Home() {
                 <h3 className="mt-2 text-xl font-semibold">{p.name}</h3>
                 <p className="mt-3 leading-relaxed text-muted">{p.description}</p>
                 {p.items && (
-                  <ul className="mt-3 space-y-1.5 text-sm text-muted">
-                    {p.items.map((i) => (
-                      <li key={i} className="flex gap-2">
-                        <span className="font-mono text-accent">›</span>
-                        <span>{i}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <details className="group mt-3">
+                    <summary className="w-fit cursor-pointer list-none font-mono text-sm text-fg hover:text-accent [&::-webkit-details-marker]:hidden">
+                      <span className="group-open:hidden">+ ver más</span>
+                      <span className="hidden group-open:inline">− ver menos</span>
+                    </summary>
+                    <ul className="mt-3 space-y-1.5 text-sm text-muted">
+                      {p.items.map((i) => (
+                        <li key={i} className="flex gap-2">
+                          <span className="font-mono text-accent">›</span>
+                          <span>{i}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
                 )}
                 {p.highlight && <p className="mt-4 font-mono text-sm text-accent">→ {p.highlight}</p>}
                 <div className="mt-auto pt-5">

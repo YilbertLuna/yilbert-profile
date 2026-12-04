@@ -43,7 +43,7 @@ export const projects: Project[] = [
     name: "Polingo Laboratorio de Idiomas",
     org: "Polingo Idiomas · App del profesor",
     description:
-      "App móvil con la que los profesores ven su agenda, evalúan a los estudiantes y siguen su progreso con gráficas.",
+      "App móvil con la que los profesores ven su agenda, evalúan a los estudiantes y registran la asistencia a clase de cada estudiante.",
     highlight: "Publicada en App Store y Google Play",
     tags: ["Flutter", "FlutterFlow", "Firebase"],
     links: [

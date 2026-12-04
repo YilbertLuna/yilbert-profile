@@ -67,8 +67,12 @@ export default function Home() {
         </section>
 
         <Section id="sobre-mi" title="sobre mí">
-          <div className="max-w-2xl space-y-4 text-lg leading-relaxed">
-            {profile.about.map((p) => <p key={p}>{p}</p>)}
+          <div className="flex flex-col gap-8 sm:flex-row sm:items-start">
+            <Image src={profile.photo} alt={`Foto de ${profile.name}`} width={160} height={160}
+              className="size-32 shrink-0 rounded-full border border-line object-cover sm:size-40" />
+            <div className="max-w-2xl space-y-4 text-lg leading-relaxed">
+              {profile.about.map((p) => <p key={p}>{p}</p>)}
+            </div>
           </div>
           <dl className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
             {skills.map((s) => (

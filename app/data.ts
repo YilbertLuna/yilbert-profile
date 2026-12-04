@@ -5,6 +5,7 @@ export const profile = {
   fullName: "Yilbert Leonardo Luna Escobar",
   title: "Ingeniero de Sistemas · Desarrollador full stack",
   location: "Cúcuta, Colombia",
+  photo: "/yilbert.webp",
   available: true,
   intro:
     "Construyo productos completos: la app, el panel, el backend y las automatizaciones que los conectan. Me importa que el software funcione en producción, no solo en la demo.",

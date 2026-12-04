@@ -48,6 +48,13 @@ export const projects: Project[] = [
     org: "Polingo Idiomas · App del profesor",
     description:
       "App móvil con la que los profesores ven su agenda, evalúan a los estudiantes y registran la asistencia a clase de cada estudiante.",
+    image: {
+      thumb: "/proyectos/app-profesor-thumb.webp",
+      full: "/proyectos/app-profesor.webp",
+      alt: "Pantalla de inicio de la app del profesor con la próxima clase y la agenda del día; los nombres están difuminados",
+      width: 1000,
+      height: 567,
+    },
     highlight: "Publicada en App Store y Google Play",
     tags: ["Flutter", "FlutterFlow", "Firebase"],
     links: [

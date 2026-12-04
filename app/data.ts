@@ -10,8 +10,8 @@ export const profile = {
     "Construyo productos completos: la app, el panel, el backend y las automatizaciones que los conectan. Me importa que el software funcione en producción, no solo en la demo.",
   about: [
     "Soy ingeniero de sistemas y desarrollador full stack. Trabajo con React y Next.js en el frontend, Node.js, PostgreSQL y Firebase en el backend, y Flutter para apps móviles.",
-    "En Polingo Idiomas fui el desarrollador principal de su sistema de gestión: un panel web, una app para profesores publicada en App Store y Google Play, y automatizaciones con IA. Cubrí el ciclo entero, desde diseñar pantallas hasta atender incidentes en producción.",
-    "Me gusta encontrar la solución simple que resuelve el problema de verdad: medir antes de optimizar, dejar el código documentado y que el que llegue después lo entienda.",
+    "Puedo llevar un producto de la idea a producción sin depender de otros: diseño las pantallas, armo el backend, automatizo lo repetitivo y me quedo para mantenerlo cuando ya lo usan personas reales.",
+    "Busco la solución simple que resuelve el problema de verdad, mido antes de optimizar y dejo el código documentado para que el que llegue después lo entienda.",
   ],
   email: "yilbert.luna.e@gmail.com",
   phone: "+57 312 310 0441",

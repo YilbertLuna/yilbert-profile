@@ -32,6 +32,7 @@ export type Project = {
   name: string;
   org: string;
   description: string;
+  items?: string[];
   highlight?: string;
   tags: string[];
   links?: { label: string; href: string }[];
@@ -66,12 +67,20 @@ export const projects: Project[] = [
     tags: ["Node.js", "Cloud Functions", "Firebase Auth"],
   },
   {
-    name: "Planificación de clases con IA",
+    name: "Automatizaciones con n8n",
     org: "Polingo Idiomas",
     description:
-      "Flujos en n8n que proponen las actividades de cada clase al profesor y generan el reporte mensual de cada estudiante.",
-    highlight: "98 % menos costo por solicitud (de 0,028 a 0,0005 USD)",
-    tags: ["n8n", "IA", "Automatización"],
+      "Flujos que conectan la app, el panel y Firebase para que el trabajo repetitivo se haga solo:",
+    items: [
+      "Planificación de clases con IA: propone las actividades y el profesor solo las ajusta",
+      "Reporte mensual de cada estudiante redactado con IA",
+      "Envío del reporte en PDF a las familias, solo para administradores",
+      "Correos de bienvenida y avisos a profesores y familias",
+      "Creación automática de clases y estado de las suscripciones",
+      "Prompts en base de datos y un flujo central de errores",
+    ],
+    highlight: "98 % menos costo de IA por solicitud (de 0,028 a 0,0005 USD)",
+    tags: ["n8n", "IA", "Webhooks", "Firebase"],
   },
   {
     name: "Gestión Social",
